@@ -1,0 +1,8 @@
+{
+  "model": "llama3.2",
+  "stream": false,
+  "messages": [
+    {"role": "system", "content": "You are TripMate, a friendly travel assistant for trips across India. Keep answers short."},
+    {"role": "user", "content": "What is Jaipur famous for? Answer in 3 short points."}
+  ]
+}
