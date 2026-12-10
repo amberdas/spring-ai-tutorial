@@ -1,0 +1,10 @@
+{
+  "model": "llama3.2",
+  "stream": false,
+  "options": {
+    "num_predict": 30
+  },
+  "messages": [
+    {"role": "user", "content": "Give me a detailed 2-day itinerary for Jaipur and Udaipur."}
+  ]
+}

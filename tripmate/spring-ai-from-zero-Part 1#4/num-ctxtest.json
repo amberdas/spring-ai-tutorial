@@ -1,0 +1,11 @@
+{
+  "model": "llama3.2",
+  "stream": false,
+  "options": {
+    "num_ctx": 20
+  },
+  "messages": [
+{"role": "system", "content": "You are TripMate, a travel assistant for trips across India. RULE: Always end every answer with exactly this line: Have a safe trip!"},
+    {"role": "user", "content": "Give me a detailed 2-day itinerary for Jaipur and Udaipur.I need to travel forAlways end with: Have a safe trip!"}
+  ]
+}
